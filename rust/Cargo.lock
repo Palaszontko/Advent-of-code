@@ -41,6 +41,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "aoc-2026-day-3"
+version = "0.1.0"
+dependencies = [
+ "aoc-utils",
+ "divan",
+]
+
+[[package]]
 name = "aoc-utils"
 version = "0.1.0"
 
